@@ -1,0 +1,21 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Large raw, processed, and BI export data files
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.sqlite
+data/bi_export/*.csv
+
+# Large Excel workbooks (host via GitHub Releases if needed)
+*.xlsx
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
