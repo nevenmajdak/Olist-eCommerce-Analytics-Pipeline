@@ -77,16 +77,34 @@ Raw Kaggle CSVs (9 files)
 
 ## Dashboard Preview & Download
 
-> **Full Interactive Workbook:** Download the complete Excel Power Query & Power Pivot file (`43 MB`) from the [**GitHub Releases (v1.0)**](../../releases "GitHub Releases") page.
+> **Full Interactive Dashboards:** Download both the **Power BI Desktop** (`olist_ecommerce_dashboard.pbix`, `35.20 MB`) and **Excel Power Query & Power Pivot** (`olist_ecommerce_dashboard.xlsx`, `42.83 MB`) files from the [**GitHub Releases**](../../releases) page.
 
-### 1. Monthly Revenue, Freight & Order Volume Trend (`01_Sales_Overview`)
-![01_Sales_Overview](images/01_Sales_Overview.png)
+---
 
-### 2. Product Category Revenue & Review Score Breakdown (`02_Product_Categories`)
-![02_Product_Categories](images/02_Product_Categories.png)
+### Part 1: Power BI Interactive Report (`.pbix`)
 
-### 3. Delivery Lead Time, Late Rate & Customer Satisfaction by State (`03_Delivery_CX`)
-![03_Delivery_CX](images/03_Delivery_CX.png)
+#### 1.1 Monthly Revenue, Freight & Order Volume Trend (`01_Sales_Overview`)
+![Power BI Sales Overview](images/pbi_01_Sales_Overview.png)
+
+#### 1.2 Product Category Revenue & Review Score Breakdown (`02_Product_Categories`)
+![Power BI Product Categories](images/pbi_02_Product_Categories.png)
+
+#### 1.3 Delivery Lead Time, Late Rate & Customer Satisfaction by State (`03_Delivery_CX`)
+![Power BI Delivery CX](images/pbi_03_Delivery_CX.png)
+
+---
+
+### Part 2: Excel Power Query & Power Pivot Dashboard (`.xlsx`)
+
+#### 2.1 Monthly Revenue, Freight & Order Volume Trend (`01_Sales_Overview`)
+![Excel Sales Overview](images/01_Sales_Overview.png)
+
+#### 2.2 Product Category Revenue & Review Score Breakdown (`02_Product_Categories`)
+![Excel Product Categories](images/02_Product_Categories.png)
+
+#### 2.3 Delivery Lead Time, Late Rate & Customer Satisfaction by State (`03_Delivery_CX`)
+![Excel Delivery CX](images/03_Delivery_CX.png)
+
 
 ---
 
