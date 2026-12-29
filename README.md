@@ -1,6 +1,6 @@
 # End-to-End E-Commerce Sales, Operations & Logistics Analytics (Olist Brazil)
 
-An end-to-end data analytics and BI engineering portfolio project analyzing **100,000+ real e-commerce orders** from the Brazilian Olist marketplace (`2016–2018`). The pipeline covers automated Python data profiling, relational SQLite database design, ETL data cleansing, SQL analytical views, and an Excel Power Query / Power Pivot star-schema dashboard.
+An end-to-end data analytics and BI engineering portfolio project analyzing **100,000+ real e-commerce orders** from the Brazilian Olist marketplace (`2016–2018`). The pipeline covers automated Python data profiling, relational SQLite database design, ETL data cleansing, SQL analytical views, an Excel Power Query / and interactive Power BI Desktop & Excel Power Pivot star-schema dashboards.
 
 ---
 
@@ -30,8 +30,9 @@ Raw Kaggle CSVs (9 files)
 [3] BI Export Layer (05_export_for_bi.py)
    │  • Clean star-schema tables & pre-aggregated validation views
    ▼
-[4] Excel Power Query & Power Pivot Dashboard
-      • Star-schema data model, DAX measures, and executive pivot charts
+[4] Power BI Desktop & Excel Power Pivot Dashboards
+    • Star-schema data model, DAX measures, and interactive executive reports
+      
 ```
 
 ---
@@ -46,9 +47,12 @@ Raw Kaggle CSVs (9 files)
 │   ├── 04_etl_and_database_schema.md          # ETL transformations & post-load reconciliation
 │   └── 05_bi_export_and_data_model.md         # Star schema & BI export documentation
 ├── images/
-│   ├── 01_Sales_Overview.png                  # Monthly sales, freight & order volume chart
-│   ├── 02_Product_Categories.png              # Top 15 product categories by revenue
-│   └── 03_Delivery_CX.png                     # State-level delivery lead time & review score
+│   ├── 01_Sales_Overview.png                  # Excel PowerPivot - Monthly sales, freight & order volume chart
+│   ├── 02_Product_Categories.png              # Excel PowerPivot - Top 15 product categories by revenue
+│   ├── 03_Delivery_CX.png                     # Excel PowerPivot - State-level delivery lead time & review score
+│   ├── pbi_01_Sales_Overview.png              # PowerBI - Monthly Revenue, Freight & Order Volume Trend
+│   ├── pbi_02_Product_Categories.png          # PowerBI - Product Category Revenue & Review Score Breakdown
+│   └── pbi_03_Delivery_CX.png                 # PowerBI - Delivery Lead Time, Late Rate & Customer Satisfaction by State
 ├── python/
 │   ├── 01_initial_profiling.py                # Automated CSV schema & null profiling
 │   ├── 02_anomaly_investigation.py            # Missing translations, multi-order reviews & stats
